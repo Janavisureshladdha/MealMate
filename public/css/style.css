@@ -1,0 +1,121 @@
+.body{
+    font-family: "Plus Jakarta sans",sans-serif;
+    width: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.container{
+    flex:1;
+}
+/* navbar */
+.navbar{
+    height: 5rem;
+    background-color: #ffffff;
+}
+
+.navbar-brand{
+    color: #FC8019;
+}
+
+.navbar-brand i{
+    font-size: 28px;
+}
+
+.nav-link{
+    color: #222222;
+}
+
+/* footer */
+
+.f-info-links a{
+    color: #222222 !important;
+    text-decoration: none;
+}
+
+.f-info-links a:hover{
+    text-decoration: underline;
+}
+
+.f-info-links,.f-info-socials,.f-info-brand{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.f-info-socials i{
+    font-size: 1.2rem;
+    margin-right: 1rem;
+}
+
+.f-info{
+    text-align: center;
+    height: 8rem;
+    background-color: #ebebeb;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: space-evenly;
+    margin: 2rem;
+    width: 100%;
+}
+
+/* cards */
+
+.card{
+    border: none;
+    margin-bottom: 2rem;
+}
+
+.card-img-top{
+    width: 100;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.card-body{
+    padding: 0px;
+}
+
+.card-text p{
+    font-weight: 400;
+}
+
+.listing-link{
+    text-decoration: none;
+}
+
+.card-img-overlay{
+    opacity: 0;
+}
+
+.card-img-overlay:hover{
+    opacity: 0.2;
+    background-color: black;
+}
+
+.add-btn{
+    background-color: #FC8019;
+}
+
+/* showRoute */
+
+.showImg{
+    width: 500px;
+    height: 400px;
+}
+.edit-btn,.delete-btn{
+    background-color: #FC8019;
+    margin-left: 2rem;
+}
+
+.edit-btn{
+    text-decoration: none;
+    color: #222222;
+}
+
+.btns{
+    display: flex;
+    align-items: center;
+}
